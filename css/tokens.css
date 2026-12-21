@@ -1,0 +1,96 @@
+/* ==========================================================================
+   Nordic Studio · Tokens del Design System (Figma "Nordic studio - Practica")
+   Colecciones: Color Styles, Spacing, Radius, Stroke, Typography Variables
+   ========================================================================== */
+@import url("../fonts/fonts.css");
+
+:root {
+  /* Primario */
+  --primario: #0c4427;
+  --primario-50: #eefcf5;
+  --primario-300: #86eab6;
+  --primario-800: #188b50;
+  --primario-1000: #062314;
+  --primario-a30: #0c44274d;
+  --primario-a80: #0c4427cc;
+
+  /* Secundario */
+  --secundario: #b9ac89;
+  --secundario-100: #e8e4d9;
+  --secundario-200: #d9d2bf;
+  --secundario-300: #cac0a5;
+  --secundario-700: #80724c;
+  --secundario-800: #665b3d;
+  --secundario-950: #332e1e;
+  --secundario-1000: #1a170f;
+
+  /* Base */
+  --base: #eeebe4;
+  --base-50: #f7f6f2;
+  --base-100: #e7e3d9;
+  --base-a30: #eeebe44d;
+
+  /* Blanco / Negro / Gris */
+  --blanco: #f2f2f2;
+  --blanco-200: #cececa;
+  --blanco-puro: #ffffff;
+  --blanco-a10: #f2f2f21a;
+  --blanco-a50: #f2f2f280;
+  --negro: #141414;
+  --negro-800: #525252;
+  --negro-a10: #1414141a;
+  --negro-a20: #14141433;
+  --gris-800: #525252;
+
+  /* Confirmación */
+  --confirmacion: #53bc79;
+  --confirmacion-800: #2e7548;
+
+  /* Estrella reseñas */
+  --estrella: #febe40;
+
+  /* Spacing */
+  --sp-2: 2px; --sp-4: 4px; --sp-6: 6px; --sp-8: 8px; --sp-10: 10px;
+  --sp-12: 12px; --sp-14: 14px; --sp-16: 16px; --sp-20: 20px; --sp-24: 24px;
+  --sp-28: 28px; --sp-32: 32px; --sp-40: 40px; --sp-48: 48px; --sp-56: 56px;
+  --sp-64: 64px; --sp-68: 68px; --sp-72: 72px; --sp-88: 88px;
+  --sp-seccion: 100px;
+
+  /* Radius */
+  --r-8: 8px; --r-10: 10px; --r-12: 12px; --r-16: 16px; --r-20: 20px;
+  --r-24: 24px; --r-28: 28px; --r-32: 32px; --r-56: 56px; --r-full: 300px;
+
+  /* Stroke */
+  --st-1: 1px; --st-2: 2px; --st-3: 3px;
+
+  /* Familias */
+  --f-body: "Zalando Sans", system-ui, sans-serif;
+  --f-sub: "Onest", system-ui, sans-serif;
+  --f-head: "STIX Two Text", Georgia, serif;
+
+  /* Escala (desktop 1440) */
+  --t-12: 12px; --t-14: 14px; --t-16: 16px; --t-18: 18px; --t-20: 20px;
+  --t-22: 22px; --t-26: 26px; --t-32: 32px; --t-40: 40px; --t-48: 48px;
+  --t-56: 56px; --t-64: 64px;
+
+  /* Movimiento (Smart Animate 150 ms del prototipo) */
+  --ease: cubic-bezier(.2, .7, .3, 1);
+  --dur: 150ms;
+
+  /* Layout */
+  --gutter: clamp(16px, 4.17vw, 60px);
+}
+
+@media (max-width: 1100px) {
+  :root {
+    --t-64: 52px; --t-56: 46px; --t-48: 40px; --t-40: 34px;
+    --sp-seccion: 80px;
+  }
+}
+@media (max-width: 720px) {
+  :root {
+    --t-64: 40px; --t-56: 34px; --t-48: 32px; --t-40: 30px; --t-32: 26px;
+    --t-26: 22px; --t-22: 20px; --t-20: 18px;
+    --sp-seccion: 64px;
+  }
+}

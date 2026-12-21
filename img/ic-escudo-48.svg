@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Atomo/Icon/Escudo Check">
+<mask id="mask0_0_85" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+<rect id="Bounding box" width="48" height="48" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_0_85)">
+<path id="Icon" d="M23.9998 46L9.5998 35.2C9.0998 34.8334 8.70814 34.3667 8.4248 33.8C8.14147 33.2334 7.9998 32.6334 7.9998 32V8.00005C7.9998 6.90005 8.39147 5.95838 9.1748 5.17505C9.95814 4.39172 10.8998 4.00005 11.9998 4.00005H35.9998C37.0998 4.00005 38.0415 4.39172 38.8248 5.17505C39.6081 5.95838 39.9998 6.90005 39.9998 8.00005V32C39.9998 32.6334 39.8581 33.2334 39.5748 33.8C39.2915 34.3667 38.8998 34.8334 38.3998 35.2L23.9998 46ZM23.9998 41L35.9998 32V8.00005H11.9998V32L23.9998 41ZM21.8998 30L33.1998 18.7L30.3998 15.8L21.8998 24.3L17.6998 20.1L14.7998 22.9L21.8998 30Z" fill="#141414"/>
+</g>
+</g>
+</svg>
