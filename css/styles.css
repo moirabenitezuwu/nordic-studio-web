@@ -590,7 +590,7 @@ button.pill:hover { background: var(--primario-50); }
 .caracteristica { width: 266px; display: flex; gap: var(--sp-16); }
 .caracteristica__icono { width: 48px; height: 48px; flex: none; border-radius: var(--r-full); background: var(--blanco-a10); display: grid; place-items: center; }
 .caracteristica strong { display: block; font-weight: 600; font-size: var(--t-18); color: var(--blanco); }
-.caracteristica span { display: block; margin-top: 4px; font-size: var(--t-14); color: var(--blanco-200); }
+.caracteristica div > span { display: block; margin-top: 4px; font-size: var(--t-14); color: var(--blanco-200); }
 .caracteristicas__foto { flex: none; width: 620px; }
 .caracteristicas__foto img { width: 100%; height: 100%; object-fit: cover; }
 
