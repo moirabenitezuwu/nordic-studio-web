@@ -740,7 +740,7 @@ button.pill:hover { background: var(--primario-50); }
   .header-wrap { padding-inline: 12px; }
   .page-top { padding-top: 12px; }
   .hero { padding-top: 12px; }
-  .header { border-radius: var(--r-16); padding: 8px 12px 8px 28px; }
+  .header { border-radius: var(--r-16); padding: 10px 12px 10px 28px; }
   .header__logo, .header__logo img { width: 47px; height: 30px; }
   .header .btn--icon { padding: 8px; }
   .header .btn--icon .ic-32 { width: 28px; height: 28px; }
@@ -752,8 +752,12 @@ button.pill:hover { background: var(--primario-50); }
   :root { --gutter: 24px; }
   body { font-size: 16px; }
 
+  /* Header mobile a 36 px del borde superior (espacio de la barra de estado, Figma) */
+  .page-top { padding-top: 36px; }
+  .hero { padding-top: 36px; }
+
   /* Hero: foto a pantalla completa, texto abajo, CTAs apilados */
-  .hero { min-height: 807px; display: flex; flex-direction: column; padding-bottom: 40px; }
+  .hero { min-height: 831px; display: flex; flex-direction: column; padding-bottom: 40px; }
   .hero__fondo img { width: 100%; height: 100%; left: 0; top: 0; object-position: 74% 50%; }
   .hero__velo { background: linear-gradient(180deg, rgba(6,35,20,0) 30%, rgba(6,35,20,.78) 62%, rgba(6,35,20,.92) 100%); }
   .hero__contenido { margin-top: auto; padding-inline: 24px; }
@@ -846,6 +850,7 @@ button.pill:hover { background: var(--primario-50); }
   /* Todos los productos */
   .wrap-wide { padding-inline: 12px; }
   .banner-cat { border-radius: var(--r-28); }
+  .wrap-wide.section { margin-top: 24px !important; }
   .banner-cat__texto { padding: 76px 20px 40px; gap: 16px; }
   .banner-cat h1 { font-size: 32px; }
   .banner-cat__bajada { font-size: 16px; }
@@ -863,8 +868,8 @@ button.pill:hover { background: var(--primario-50); }
   .tile-promo__icono { display: block; left: auto; right: 12px; top: 18px; width: 76px; }
 
   /* Perfil de producto */
-  .compra { margin-top: 40px !important; padding-inline: 0; gap: 0; }
-  .compra nav[aria-label="Migas de pan"] { display: none; }
+  .compra { margin-top: 12px !important; padding-inline: 0; gap: 0; }
+  .compra nav[aria-label="Migas de pan"] { padding: 8px 20px 16px; }
   .compra__grid { gap: 0; }
   .galeria { flex-direction: column; }
   .galeria__miniaturas, .galeria__zoom { display: none; }
